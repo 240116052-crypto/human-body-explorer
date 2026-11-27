@@ -5,17 +5,45 @@
 
 Human Body Explorer is an interactive educational web application designed to help students explore human anatomy, understand body systems, and test their knowledge through interactive quizzes.
 
-This project was developed for the PED 379 Web Programming Midterm 2 assignment.
+The application combines educational content, interactive illustrations, real-time API integration, and client-side form validation.
+
+This project was developed for the PED 379 Web Programming Midterm 2 assignment at SDU University.
+
+## Project Links
+
+- Live Website: https://240116052-crypto.github.io/human-body-explorer/
+- GitHub Repository: https://github.com/240116052-crypto/human-body-explorer
+- Figma Design: [Insert final Figma design link]
+- Canva Design or Export: [Insert required design link]
 
 ## Main Features
 
-### Interactive Anatomy
-- Six interactive human organs
-- Clickable anatomy hotspots
-- Organ information cards
-- Dynamic descriptions and interesting facts
+### 1. Interactive Anatomy
 
-### Body Systems
+The application allows users to explore six major human organs:
+
+- Brain
+- Heart
+- Lungs
+- Stomach
+- Liver
+- Kidneys
+
+Features include:
+
+- Six interactive anatomy hotspots
+- Six clickable organ cards
+- Dynamic organ illustrations
+- Detailed organ descriptions
+- Interesting anatomical facts
+- Dynamic color changes
+- Active organ highlighting
+- Encyclopedia integration
+
+### 2. Body Systems
+
+Users can explore six major human body systems:
+
 - Nervous System
 - Circulatory System
 - Respiratory System
@@ -23,182 +51,577 @@ This project was developed for the PED 379 Web Programming Midterm 2 assignment.
 - Skeletal System
 - Muscular System
 
-### Anatomy Encyclopedia
-- Wikipedia REST API integration
-- Asynchronous article search
-- Medical content filtering
-- English, Kazakh, and Russian search support
-- Loading, success, empty, and error states
-- Interactive article modal
-- Search input validation
+Each system includes:
 
-### Interactive Quiz
+- Interactive system cards
+- Educational illustrations
+- System descriptions
+- Main organs and components
+- Dynamic information panels
+
+### 3. Did You Know?
+
+The application presents interesting educational facts about the human body.
+
+Examples include:
+
+- Number of bones in the adult human body
+- Approximate daily heartbeats
+- Number of neurons in the human brain
+- The largest organ of the human body
+
+### 4. Anatomy Encyclopedia
+
+The encyclopedia provides educational information using the Wikipedia API.
+
+Features include:
+
+- Real-time article search
+- Medical and anatomical content filtering
+- English, Kazakh, and Russian search support
+- Correction of selected common spelling mistakes
+- Popular search suggestions
+- Dynamic article cards
+- Article illustrations
+- Interactive article modal
+- Full article descriptions
+- Wikipedia source attribution
+- Retry functionality
+
+The search interface supports four API states:
+
+1. Loading state
+2. Success state
+3. Empty state
+4. Error state
+
+### 5. Interactive Anatomy Quiz
+
+The quiz allows users to test their knowledge of human anatomy.
+
+Quiz features include:
+
 - 315 question variants
 - Seven topic categories
 - Three difficulty levels
-- Selection of 5, 10, or 15 questions
-- Instant answer feedback
+- Selection of question count
+- Interactive answer options
+- Instant correct and incorrect answer feedback
 - Progress tracking
 - Automatic score calculation
-- Quiz restart functionality
+- Percentage calculation
+- Final results
+- Restart functionality
 
-### Form Validation
-- Full name validation
-- Topic selection validation
-- Question count validation
-- Difficulty selection validation
-- Email validation
-- Custom error and success messages
+Available question counts:
+
+- 5 questions
+- 10 questions
+- 15 questions
+
+Available difficulty levels:
+
+- Easy
+- Medium
+- Hard
+
+Available quiz categories:
+
+- All Body Systems
+- Human Organs
+- Nervous System
+- Circulatory System
+- Respiratory System
+- Digestive System
+- Skeletal System
+- Muscular System
+
+All Body Systems is a combined quiz option covering the seven individual topic categories.
+
+### 6. Client-Side Form Validation
+
+The application includes custom JavaScript form validation.
+
+Quiz form validation:
+
+- Required full name
+- Valid name format
+- Required topic selection
+- Question count selection
+- Difficulty level selection
+- Custom error messages
+- Success feedback
+
+Search form validation:
+
+- Required search input
+- Minimum input length
+- Maximum input length
+- Custom validation messages
+
+Newsletter form validation:
+
+- Required email address
+- Valid email format
+- Error messages
+- Success messages
 
 The newsletter is a demonstration feature.
-No actual emails are sent.
 
-### Responsive Design
-- Desktop layout
-- Tablet layout
-- Mobile layout
+No actual subscription emails are sent.
+
+### 7. Responsive Web Design
+
+The application supports:
+
+- Desktop screens
+- Tablet screens
+- Mobile screens
 - Responsive navigation
-- CSS Grid and Flexbox
-- Figma-to-Code implementation
-- PerfectPixel visual comparison
+- Responsive card layouts
+- Flexible grids
+- Mobile-friendly forms
+
+The original interface was designed using Figma.
+
+PerfectPixel was used to compare the implementation with the reference design and improve visual alignment.
 
 ## Technologies Used
 
-- HTML5
+### Frontend
+
+- Semantic HTML5
 - CSS3
-- Vanilla JavaScript (ES6+)
-- REST API
+- Vanilla JavaScript ES6+
+- CSS Grid
+- Flexbox
+- Media Queries
+- CSS Variables
+- CSS Animations
+
+### JavaScript
+
+- JavaScript Modules
+- DOM Manipulation
+- Event Listeners
+- Functions
+- Arrays
+- Objects
+- Conditional Statements
+- Loops
+- Async/Await
+- Promises
 - Fetch API
 - JSON
-- Async/Await
-- DOM Manipulation
-- Git and GitHub
+- Try/Catch/Finally
+
+### Development Tools
+
+- Visual Studio Code
+- Git
+- GitHub
+- GitHub Pages
 - Figma
 - PerfectPixel
-- Visual Studio Code
+- Live Server
+- Chrome Developer Tools
+
+### AI-Assisted Development
+
+- ChatGPT
+- Figma AI
 
 ## Project Structure
 
-    Human Body Explorer/
-    ├── assets/
-    │   └── images/
-    │       ├── anatomy-character.png
-    │       ├── organs-sheet.png
-    │       └── favicon.png
-    ├── js/
-    │   ├── anatomy.js
-    │   ├── systems.js
-    │   ├── data.js
-    │   ├── api.js
-    │   ├── quiz.js
-    │   ├── validation.js
-    │   └── newsletter.js
-    ├── index.html
-    ├── styles.css
-    ├── app.js
-    ├── README.md
-    ├── AGENTS.md
-    └── .gitignore
+    human-body-explorer/
+    |
+    |-- assets/
+    |   |-- images/
+    |       |-- anatomy-character.png
+    |       |-- organs-sheet.png
+    |       |-- favicon.png
+    |
+    |-- js/
+    |   |-- anatomy.js
+    |   |-- api.js
+    |   |-- data.js
+    |   |-- newsletter.js
+    |   |-- quiz.js
+    |   |-- systems.js
+    |   |-- validation.js
+    |
+    |-- index.html
+    |-- styles.css
+    |-- app.js
+    |-- README.md
+    |-- AGENTS.md
+    |-- .gitignore
 
-## API Integration
+## File Responsibilities
 
-The application uses the Wikipedia API to retrieve educational information about human anatomy and medical topics.
+### index.html
 
-Primary REST API:
+Contains the semantic structure of the application.
+
+Includes:
+
+- Header and navigation
+- Home section
+- Interactive anatomy section
+- Body systems section
+- Educational facts
+- Anatomy encyclopedia
+- Quiz section
+- Footer
+
+### styles.css
+
+Contains the visual design of the application.
+
+Includes:
+
+- Color palette
+- Typography
+- Layouts
+- Cards
+- Buttons
+- Animations
+- Responsive design
+- Form styling
+- API result styling
+- Modal styling
+
+### app.js
+
+Main JavaScript entry point.
+
+Responsibilities:
+
+- Import JavaScript modules
+- Initialize application functionality
+- Initialize interactive anatomy
+- Initialize body systems
+- Initialize encyclopedia
+- Initialize quiz
+- Initialize validation
+- Initialize newsletter
+- Handle mobile navigation
+
+### anatomy.js
+
+Handles:
+
+- Organ card generation
+- Interactive hotspots
+- Organ selection
+- Dynamic organ information
+- Active card highlighting
+
+### systems.js
+
+Handles:
+
+- Body system card generation
+- Body system selection
+- Dynamic information panels
+
+### data.js
+
+Contains educational information used by the application.
+
+Includes:
+
+- Organ names
+- Organ descriptions
+- Organ facts
+- Body system information
+- Visual color configurations
+
+### api.js
+
+Handles Wikipedia API integration.
+
+Includes:
+
+- API requests
+- Search query preparation
+- Medical content filtering
+- JSON processing
+- Loading states
+- Error handling
+- Empty results
+- Dynamic article rendering
+- Article modal functionality
+
+### quiz.js
+
+Handles:
+
+- Quiz question variants
+- Topic selection
+- Difficulty selection
+- Question count
+- Question generation
+- Answer checking
+- Progress tracking
+- Score calculation
+- Final results
+- Quiz restart
+
+### validation.js
+
+Handles client-side quiz form validation and custom feedback.
+
+### newsletter.js
+
+Handles newsletter email validation and footer interactions.
+
+### AGENTS.md
+
+Contains project-specific development instructions, coding rules, AI usage rules, security requirements, and testing guidelines.
+
+### .gitignore
+
+Excludes unnecessary files, temporary files, environment variables, and development dependencies from Git version control.
+
+## REST API Integration
+
+The application uses the Wikipedia API to retrieve educational anatomy and medical information.
+
+### Primary REST API Endpoint
 
     https://en.wikipedia.org/w/rest.php/v1/search/page
 
-Fallback API:
+### Fallback API Endpoint
 
     https://en.wikipedia.org/w/api.php
 
-API functionality includes:
+### API Workflow
 
-- Asynchronous HTTP requests
-- JSON response processing
-- Medical article filtering
-- Dynamic DOM rendering
-- Exception handling
-- Loading indicators
-- Empty result handling
-- Retry functionality
+1. The user enters a search term.
+2. JavaScript validates the input.
+3. The search query is prepared.
+4. A loading indicator is displayed.
+5. The application sends an asynchronous API request.
+6. The API returns a JSON response.
+7. Relevant medical articles are selected.
+8. Results are dynamically displayed.
+9. The user can open a full article.
+10. Errors and empty results are handled.
 
-No API key is required.
+The application uses keyword-based medical filtering to improve search relevance.
 
-## Installation and Setup
+The filtering system is not guaranteed to identify every medical article correctly.
 
-1. Clone or download the GitHub repository.
-2. Open the project folder in Visual Studio Code.
-3. Install the Live Server extension.
-4. Open index.html using Live Server.
-5. Explore the application in your browser.
+No private API key is required.
 
-An internet connection is required for encyclopedia searches.
+An internet connection is required for live encyclopedia searches.
 
-## Design
+## Installation and Local Setup
 
-The initial interface was designed using Figma and implemented using semantic HTML, CSS, and Vanilla JavaScript.
+### Requirements
 
-PerfectPixel was used to compare the implemented interface with the reference design.
+- Visual Studio Code
+- A modern web browser
+- Live Server extension
+- Internet connection for API functionality
 
-Figma Design:
-[Insert Figma link]
+### Clone the Repository
+
+    git clone https://github.com/240116052-crypto/human-body-explorer.git
+
+### Open the Project
+
+    cd human-body-explorer
+
+Open the project folder in Visual Studio Code.
+
+Right-click index.html and select:
+
+    Open with Live Server
+
+The application will open in your browser.
+
+No npm installation is required.
+
+No external JavaScript framework is required.
+
+## Deployment
+
+The application is deployed using GitHub Pages.
+
+Deployment configuration:
+
+- Hosting Platform: GitHub Pages
+- Source: Deploy from a branch
+- Branch: main
+- Directory: / (root)
+- HTTPS: Enabled
 
 Live Website:
-[Insert GitHub Pages link]
 
-GitHub Repository:
-[Insert repository link]
+https://240116052-crypto.github.io/human-body-explorer/
+
+## Accessibility
+
+The application includes accessibility features such as:
+
+- Semantic HTML elements
+- Alternative image descriptions
+- Explicit form labels
+- Accessible buttons
+- ARIA labels
+- ARIA live regions
+- Visible keyboard focus
+- Keyboard-accessible controls
+- Reduced motion support
+
+## Security and Privacy
+
+- No private API keys are included.
+- No passwords are stored.
+- No user account is required.
+- Newsletter subscription is a demonstration.
+- External API text is rendered using safe DOM methods.
+- HTTPS endpoints are used.
+- Environment files are excluded through .gitignore.
+
+## Testing
+
+The application includes the following testing areas:
+
+### Interactive Anatomy
+
+- Organ card visibility
+- Hotspot selection
+- Dynamic organ information
+- Active card highlighting
+
+### Body Systems
+
+- System card selection
+- Dynamic system information
+
+### API Integration
+
+- Valid medical search
+- Multilingual search
+- Loading state
+- Successful API response
+- Empty search results
+- Invalid search input
+- Network error handling
+- Retry functionality
+- Article modal functionality
+
+### Quiz
+
+- Five-question quiz
+- Ten-question quiz
+- Fifteen-question quiz
+- Difficulty selection
+- Topic selection
+- Correct answer feedback
+- Incorrect answer feedback
+- Progress indicator
+- Final score
+- Quiz restart
+
+### Form Validation
+
+- Empty required fields
+- Invalid input
+- Valid input
+- Custom feedback
+
+### Responsive Design
+
+- Desktop layout
+- Tablet layout
+- Mobile layout
+- Mobile navigation
+
+Core API and quiz functionality were manually tested during development.
 
 ## Team Members
 
 ### Student 1
-- Name:
-- Student ID:
-- Responsibilities:
+
+- Full Name: [Student 1 full name]
+- Student ID: [Student 1 ID]
+- GitHub Username: [GitHub username]
+- Responsibilities: [Actual contributions]
 
 ### Student 2
-- Name:
-- Student ID:
-- Responsibilities:
+
+- Full Name: [Student 2 full name]
+- Student ID: [Student 2 ID]
+- GitHub Username: [GitHub username]
+- Responsibilities: [Actual contributions]
 
 ### Student 3
-- Name:
-- Student ID:
-- Responsibilities:
+
+- Full Name: [Student 3 full name]
+- Student ID: [Student 3 ID]
+- GitHub Username: [GitHub username]
+- Responsibilities: [Actual contributions]
 
 ## AI Usage Disclosure
 
-AI tools, including ChatGPT and Figma AI, were used during project development.
+AI-assisted development was used during the creation of this project.
+
+AI tools used:
+
+- ChatGPT
+- Figma AI
 
 AI assistance included:
 
 - Brainstorming project ideas
-- Generating initial design concepts
-- Generating and improving HTML, CSS, and JavaScript code
-- Debugging JavaScript functions
-- Supporting REST API integration
-- Improving form validation
+- Creating initial design concepts
+- Generating educational interface layouts
+- Generating HTML code
+- Generating CSS styles
+- Generating JavaScript functionality
+- Developing interactive anatomy features
+- Developing quiz functionality
 - Generating quiz question variants
-- Improving responsive layouts
+- Supporting REST API integration
+- Improving search relevance
+- Developing client-side validation
+- Debugging errors
+- Improving responsive design
 - Resolving PerfectPixel alignment issues
 - Preparing project documentation
+- Supporting Git and GitHub deployment
 
-The team is responsible for reviewing, testing, understanding, and explaining the final implementation.
+AI-generated suggestions and code were integrated into the project during development.
+
+The team is responsible for reviewing, testing, understanding, and explaining the final implementation during the individual oral defense.
+
+Any additional AI tools used by team members, including GitHub Copilot, must be documented according to their actual usage.
 
 ## Educational Disclaimer
 
-This application is intended for educational purposes only.
+Human Body Explorer is intended for educational purposes only.
 
-It does not provide professional medical advice, diagnosis, or treatment.
+The application does not provide professional medical advice, diagnosis, or treatment.
 
-Encyclopedia content is retrieved from Wikipedia and attributed to its original source.
+Medical and anatomical information retrieved from Wikipedia is attributed to its original source.
+
+## References
+
+- Wikipedia: https://www.wikipedia.org/
+- MediaWiki REST API: https://www.mediawiki.org/wiki/API:REST_API
+- MDN Web Docs: https://developer.mozilla.org/
+- GitHub Pages: https://pages.github.com/
+- Google Fonts: https://fonts.google.com/
 
 ## Course Information
 
+- University: SDU University
 - Course: PED 379 — Web Programming
 - Assignment: Midterm 2 Project
-- University: SDU University
 - Section: [Section number]
 - Academic Year: 2026
-
+- Project Name: Human Body Explorer
