@@ -1,10 +1,13 @@
-
 /*
-Student Names: [Full names]
-Student IDs: [Student IDs]
+Student Names and IDs:
+Kyrgyzbay Zarina — 240116052
+Batyrkhanuly Bekzhan — 240116071
+Baysalbayev Nurtolgan — 240116057
+
 Course: PED 379 — Web Programming
-Section: [Section number]
+Section: 05
 Assignment: Midterm 2 Project
+Project: Human Body Explorer
 */
 
 // =============================

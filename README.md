@@ -543,28 +543,67 @@ The application includes the following testing areas:
 
 Core API and quiz functionality were manually tested during development.
 
-## Team Members
+## Team Members and Responsibilities
 
-### Student 1
+### Kyrgyzbay Zarina — 240116052
 
-- Full Name: [Student 1 full name]
-- Student ID: [Student 1 ID]
-- GitHub Username: [GitHub username]
-- Responsibilities: [Actual contributions]
+Role: UI/UX Designer, Frontend Developer & Project Leader
 
-### Student 2
+Responsible files:
+- styles.css
+- app.js
+- README.md
 
-- Full Name: [Student 2 full name]
-- Student ID: [Student 2 ID]
-- GitHub Username: [GitHub username]
-- Responsibilities: [Actual contributions]
+Responsibilities:
+- Figma UI/UX design
+- CSS styling and animations
+- PerfectPixel alignment
+- Responsive web design
+- JavaScript module integration
+- Project documentation
+- GitHub repository management
+- GitHub Pages deployment
 
-### Student 3
+### Batyrkhanuly Bekzhan — 240116071
 
-- Full Name: [Student 3 full name]
-- Student ID: [Student 3 ID]
-- GitHub Username: [GitHub username]
-- Responsibilities: [Actual contributions]
+Role: HTML & Interactive Anatomy Developer
+
+Responsible files:
+- index.html
+- js/anatomy.js
+- js/systems.js
+- js/data.js
+
+Responsibilities:
+- Semantic HTML5 structure
+- Interactive anatomy hotspots
+- Dynamic organ cards
+- Body systems functionality
+- Educational anatomy content
+- Interactive component testing
+
+### Baysalbayev Nurtolgan — 240116057
+
+Role: API & JavaScript Developer
+
+Responsible files:
+- js/api.js
+- js/quiz.js
+- js/validation.js
+- js/newsletter.js
+- AGENTS.md
+
+Responsibilities:
+- Wikipedia REST API integration
+- Encyclopedia search functionality
+- Asynchronous API requests
+- JSON data processing
+- Quiz functionality
+- Score calculation
+- Client-side form validation
+- Newsletter validation
+- Error handling
+- Development guidelines
 
 ## AI Usage Disclosure
 
@@ -622,6 +661,6 @@ Medical and anatomical information retrieved from Wikipedia is attributed to its
 - University: SDU University
 - Course: PED 379 — Web Programming
 - Assignment: Midterm 2 Project
-- Section: [Section number]
-- Academic Year: 2026
+- Section: 05
+- Academic Year: 2026–2027
 - Project Name: Human Body Explorer
