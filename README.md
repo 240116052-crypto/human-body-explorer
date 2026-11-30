@@ -11,8 +11,8 @@ This project was developed for the PED 379 Web Programming Midterm 2 assignment 
 
 ## Project Links
 
-- Live Website: https://240116052-crypto.github.io/human-body-explorer/
-- GitHub Repository: https://github.com/240116052-crypto/human-body-explorer
+- Live Website: https://zarinaa11.github.io/human-body-explorer/
+- GitHub Repository: https://github.com/zarinaa11/human-body-explorer
 - Figma Design: https://www.figma.com/make/3i6fGk4LJuz9uAto3f47s2/Build-Human-Body-Explorer?t=aT7olwGeqPNpst8M-1
 
 ## Main Features
