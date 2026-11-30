@@ -1,10 +1,9 @@
-
 # AGENTS.md
 
 ## Project Information
 
 Project Name: Human Body Explorer
-Course: PED 379 — Web Programming
+Course: Web Programming PED 379
 Assignment: Midterm 2 Project
 
 ## Project Purpose
