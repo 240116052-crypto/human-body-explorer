@@ -28,25 +28,19 @@ const topics = [
 // ============================
 
 function check(input, errorId, message) {
+    const isValid = !message;
 
-    input.classList.toggle("invalid", Boolean(message));
+    input.classList.toggle("invalid", !isValid);
+    input.classList.toggle("valid", isValid);
 
-    input.classList.toggle("valid", !message);
-
-    if (message) {
-
-        input.setAttribute("aria-invalid", "true");
-
-    } else {
-
+    if (isValid) {
         input.removeAttribute("aria-invalid");
-
+    } else {
+        input.setAttribute("aria-invalid", "true");
     }
 
     byId(errorId).textContent = message;
-
-    return !message;
-
+    return isValid;
 }
 
 // ============================
