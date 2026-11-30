@@ -121,7 +121,7 @@ function selectOrgan(key) {
 
 
 // ==================================
-// 2. CREATE SIX ORGAN CARDS
+// 2. CREATE SIX ORGAN CARD
 // ==================================
 
 function renderOrganCards() {
