@@ -576,11 +576,8 @@ function showResults() {
     byId("quiz-result").hidden = false;
 
 
-    const percentage = Math.round(
-
-        score / questions.length * 100
-
-    );
+const totalQuestions = questions.length;
+const percentage = Math.round((score / totalQuestions) * 100);
 
 
     byId("result-message").textContent =
