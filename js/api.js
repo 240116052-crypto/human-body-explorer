@@ -200,13 +200,18 @@ function filterMedicalArticles(articles) {
 
         // Remove unrelated topics
 
-        // Filter out unrelated and non-medical articles
-        if (
-            unrelatedPattern.test(`${title} ${metadata}`) ||
-            !medicalPattern.test(content)
-        ) {
+        if (unrelatedPattern.test(
+            `${title} ${metadata}`
+        )) {
             return;
         }
+
+        // Keep medical and biological results
+
+        if (!medicalPattern.test(content)) {
+            return;
+        }
+
         // Prevent duplicate articles
 
         const key = title.toLowerCase().trim();
