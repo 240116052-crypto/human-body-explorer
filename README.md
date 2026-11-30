@@ -1,6 +1,5 @@
 
 # Human Body Explorer
-
 ## Project Overview
 
 Human Body Explorer is an interactive educational web application designed to help students explore human anatomy, understand body systems, and test their knowledge through interactive quizzes.
@@ -606,38 +605,16 @@ Responsibilities:
 
 ## AI Usage Disclosure
 
-AI-assisted development was used during the creation of this project.
+## AI Usage Disclosure
 
-AI tools used:
+AI-assisted tools were used during project development.
 
-- ChatGPT
-- Figma AI
+- ChatGPT: coding assistance, debugging, and documentation.
+- Figma AI: UI/UX design and visual prototyping.
 
-AI assistance included:
+GitHub Copilot was installed and tested, but technical issues prevented its successful use.
 
-- Brainstorming project ideas
-- Creating initial design concepts
-- Generating educational interface layouts
-- Generating HTML code
-- Generating CSS styles
-- Generating JavaScript functionality
-- Developing interactive anatomy features
-- Developing quiz functionality
-- Generating quiz question variants
-- Supporting REST API integration
-- Improving search relevance
-- Developing client-side validation
-- Debugging errors
-- Improving responsive design
-- Resolving PerfectPixel alignment issues
-- Preparing project documentation
-- Supporting Git and GitHub deployment
-
-AI-generated suggestions and code were integrated into the project during development.
-
-The team is responsible for reviewing, testing, understanding, and explaining the final implementation during the individual oral defense.
-
-Any additional AI tools used by team members, including GitHub Copilot, must be documented according to their actual usage.
+The team reviewed and tested the implementation and is responsible for understanding the final code.
 
 ## Educational Disclaimer
 
